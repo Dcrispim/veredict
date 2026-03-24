@@ -44,3 +44,6 @@ Thumbs.db
 .claude/settings.local.json
 *.db
 *.veredict
+.vscode/*
+*.db-wal
+*.db-shm

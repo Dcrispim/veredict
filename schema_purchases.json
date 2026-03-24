@@ -1,0 +1,303 @@
+[
+    {
+        "table": "Purchase",
+        "fields": {
+            "id": {
+                "type": "integer",
+                "primaryKey": true,
+                "autoIncrement": true
+            },
+            "uuid": {
+                "type": "uuid",
+                "unique": true
+            },
+            "purchaseStatusId": {
+                "type": "integer",
+                "min": 1,
+                "max": 10
+            },
+            "providerId": {
+                "type": "integer"
+            },
+            "methodId": {
+                "type": "integer"
+            },
+            "integrationId": {
+                "type": "integer",
+                "min": 1,
+                "max": 100
+            },
+            "optionId": {
+                "type": "integer"
+            },
+            "batchId": {
+                "type": "integer"
+            },
+            "consumerId": {
+                "type": "integer"
+            },
+            "consumerReferenceId": {
+                "type": "integer"
+            },
+            "methodKey": {
+                "type": "string"
+            },
+            "providerKey": {
+                "type": "string"
+            },
+            "integrationCode": {
+                "type": "string"
+            },
+            "amount": {
+                "type": "number"
+            },
+            "findCode": {
+                "type": "string"
+            },
+            "input": {
+                "type": "json",
+                "body": {
+                    "name": {
+                        "type": "enum",
+                        "enumValues": [
+                            "João Silva",
+                            "Maria Oliveira",
+                            "Pedro Santos",
+                            "Ana Souza",
+                            "Lucas Pereira",
+                            "Juliana Costa",
+                            "Gabriel Rodrigues",
+                            "Beatriz Almeida",
+                            "Rafael Ferreira",
+                            "Camila Gomes",
+                            "Bruno Ribeiro",
+                            "Fernanda Carvalho",
+                            "Diego Martins",
+                            "Larissa Rocha",
+                            "Thiago Alves",
+                            "Amanda Barros",
+                            "Felipe Cardoso",
+                            "Vanessa Teixeira",
+                            "Gustavo Correia",
+                            "Priscila Nunes",
+                            "John Smith",
+                            "Emily Johnson",
+                            "Michael Brown",
+                            "Sarah Davis",
+                            "David Wilson",
+                            "Jessica Taylor",
+                            "Daniel Anderson",
+                            "Laura Thomas",
+                            "James Moore",
+                            "Olivia Martin",
+                            "Mateo González",
+                            "Sofía Ramírez",
+                            "Liam O’Connor",
+                            "Aisha Khan",
+                            "Chen Wei",
+                            "Yuki Tanaka",
+                            "Ivan Petrov",
+                            "Fatima Zahra",
+                            "Noah Müller",
+                            "Amara Okafor",
+                            "incetivavw"
+                        ]
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "cpf": {
+                        "type": "enum",
+                        "enumValues": [
+                            "79772721058",
+                            "46769532085",
+                            "55601898049",
+                            "15194929013",
+                            "74704364054",
+                            "65121665075",
+                            "88532476066",
+                            "58701844016",
+                            "12209156025",
+                            "33550339011",
+                            "94172016030",
+                            "17339858083",
+                            "63152629028",
+                            "76899978059",
+                            "21696842042",
+                            "45029637044",
+                            "83937777040",
+                            "57629392001",
+                            "75833528003"
+                        ]
+                    },
+                    "realm": {
+                        "type": "enum",
+                        "enumValues": [
+                            "incetivavw",
+                            "google",
+                            "facebook",
+                            "apple",
+                            "microsoft",
+                            "yahoo",
+                            "amazon",
+                            "twitter",
+                            "instagram",
+                            "linkedin",
+                            "reddit",
+                            "pinterest",
+                            "tumblr",
+                            "vk",
+                            "yahoo"
+                        ]
+                    }
+                }
+            },
+            "delivery": {
+                "type": "string"
+            },
+            "tracking": {
+                "type": "string"
+            },
+            "note": {
+                "type": "string"
+            },
+            "retryCount": {
+                "type": "integer"
+            },
+            "revalidateCount": {
+                "type": "integer"
+            },
+            "delay": {
+                "type": "integer"
+            },
+            "fallbackParentId": {
+                "type": "integer"
+            },
+            "firstPurchaseEventKey": {
+                "type": "string"
+            },
+            "isFraud": {
+                "type": "boolean"
+            },
+            "isAmbiguous": {
+                "type": "boolean"
+            },
+            "requestAfter": {
+                "type": "datetime"
+            },
+            "deliveryAt": {
+                "type": "datetime"
+            },
+            "created": {
+                "type": "datetime"
+            },
+            "modified": {
+                "type": "datetime"
+            }
+        }
+    },
+    {
+        "table": "Integration",
+        "fields": {
+            "id": {
+                "type": "integer",
+                "primaryKey": true,
+                "autoIncrement": true
+            },
+            "methodId": {
+                "type": "integer"
+            },
+            "enabled": {
+                "type": "boolean"
+            },
+            "available": {
+                "type": "boolean"
+            },
+            "code": {
+                "type": "string"
+            },
+            "name": {
+                "type": "enum",
+                "enumValues": [
+                    "Petrobras Premmia",
+                    "Claro Clube",
+                    "Vivo Valoriza",
+                    "TIM Mais Vantagens",
+                    "Programa de Pontos LATAM Pass",
+                    "Smiles (Gol)",
+                    "TudoAzul",
+                    "Livelo",
+                    "Esfera (Santander)",
+                    "Nubank Rewards",
+                    "Inter Loop",
+                    "C6 Átomos",
+                    "XP Invest Club",
+                    "Mercado Pontos (Mercado Livre)",
+                    "Amazon Prime Benefícios",
+                    "Magalu Cash (Magazine Luiza)",
+                    "Americanas Mais",
+                    "Submarino Prime",
+                    "Shopee Moedas",
+                    "iFood Benefícios",
+                    "Rappi Prime",
+                    "Uber Rewards",
+                    "99Pay Cashback",
+                    "PicPay Cashback",
+                    "PagBank Benefícios",
+                    "RecargaPay Rewards",
+                    "Ame Digital Cashback",
+                    "Méliuz Cashback",
+                    "Banco do Brasil Ponto pra Você",
+                    "Bradesco Fidelidade",
+                    "Itaú Sempre Presente",
+                    "Caixa Pontos"
+                ]
+            },
+            "fee": {
+                "type": "number"
+            },
+            "feeType": {
+                "type": "string"
+            },
+            "isOpenValue": {
+                "type": "boolean"
+            },
+            "minValue": {
+                "type": "number"
+            },
+            "maxValue": {
+                "type": "number"
+            },
+            "created": {
+                "type": "datetime"
+            },
+            "modified": {
+                "type": "datetime"
+            },
+            "inputType": {
+                "type": "string"
+            },
+            "about": {
+                "type": "string"
+            },
+            "deliveryTime": {
+                "type": "integer"
+            },
+            "deliveryTimeType": {
+                "type": "string"
+            },
+            "expirationTime": {
+                "type": "integer"
+            },
+            "expirationTimeType": {
+                "type": "string"
+            },
+            "pictures": {
+                "type": "string"
+            },
+            "categories": {
+                "type": "string"
+            }
+        }
+    }
+]
