@@ -1,0 +1,21 @@
+{
+  "name": "veredict-dsl",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/veredict-dsl/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": [
+        "{options.outputPath}"
+      ],
+      "options": {
+        "outputPath": "dist/libs/veredict-dsl",
+        "main": "libs/veredict-dsl/src/index.ts",
+        "tsConfig": "libs/veredict-dsl/tsconfig.lib.json",
+        "assets": []
+      }
+    }
+  }
+}
